@@ -1,16 +1,28 @@
-## Hi there 👋
+Mohammed Zubair 👋
 
-<!--
-**Zubair-dev-cloud/Zubair-dev-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Cloud Engineer | Cloud & Infrastructure Enthusiast
 
-Here are some ideas to get you started:
+I'm currently building my foundation in IT and Cloud Computing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently Learning
+
+- Python
+- Linux
+- Computer Networking
+- Microsoft Azure
+
+🎯 My Goals
+
+- Build strong IT fundamentals.
+- Earn Microsoft Azure certifications.
+- Develop practical cloud projects.
+- Explore Cloud Infrastructure and DevOps.
+
+🛠️ My Tech Journey
+
+This repository documents my learning progress, experiments, notes, and projects as I work towards becoming a Cloud Engineer.
+
+🌐 Connect With Me
+
+- GitHub: @Zubair-dev-cloud (https://github.com/Zubair-dev-cloud)
+- X: MohammedZubair (https://x.com/MohammedZubair)
